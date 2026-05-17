@@ -1,0 +1,11 @@
+#include "utils.h"
+#include <iostream>
+using namespace std;
+
+void printMessage(const string& msg) {
+    cout << "[INFO] " << msg << endl;
+}
+
+int getVersion() {
+    return 1;
+}
