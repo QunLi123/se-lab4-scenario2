@@ -9,3 +9,4 @@ void printMessage(const string& msg) {
 int getVersion() {
     return 1;
 }
+// B2: added utility function comment

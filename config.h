@@ -6,3 +6,4 @@
 #define DEBUG_MODE  true
 
 #endif
+// B2: added config for branch B2
