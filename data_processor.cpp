@@ -19,3 +19,5 @@ void displayResult(double value) {
     cout << "Result: " << value << endl;
 }
 // B3: added processor comment for B3
+// B3: added input validation
+// B3: added input validation

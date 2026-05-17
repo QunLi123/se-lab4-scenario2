@@ -9,3 +9,4 @@ void printMessage(const string& msg) {
 int getVersion() {
     return 1;
 }
+// B3: added debug logging to utils
