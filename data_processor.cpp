@@ -18,3 +18,4 @@ double calculateAverage(int arr[], int size) {
 void displayResult(double value) {
     cout << "Result: " << value << endl;
 }
+// B3: added processor comment for B3
